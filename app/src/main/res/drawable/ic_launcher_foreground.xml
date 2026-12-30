@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- El concepto en un icono: marco luminoso, campana que irrumpe y la ✕ en la esquina. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Resplandor del marco -->
+    <path
+        android:pathData="M42,30H66C72.6,30 78,35.4 78,42V66C78,72.6 72.6,78 66,78H42C35.4,78 30,72.6 30,66V42C30,35.4 35.4,30 42,30Z"
+        android:strokeAlpha="0.28"
+        android:strokeColor="#FF8B5CF6"
+        android:strokeWidth="9" />
+
+    <path
+        android:pathData="M42,30H66C72.6,30 78,35.4 78,42V66C78,72.6 72.6,78 66,78H42C35.4,78 30,72.6 30,66V42C30,35.4 35.4,30 42,30Z"
+        android:strokeWidth="4">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="78"
+                android:endY="30"
+                android:startX="30"
+                android:startY="78"
+                android:type="linear">
+                <item android:color="#FF22D3EE" android:offset="0" />
+                <item android:color="#FF8B5CF6" android:offset="0.55" />
+                <item android:color="#FFF472B6" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Campana -->
+    <path android:pathData="M54,41C52.5,41 51.3,42.2 51.3,43.7V44.8C47.1,46 44.4,49.8 44.4,54.3V61.3L41.6,64.5V65.8H66.4V64.5L63.6,61.3V54.3C63.6,49.8 60.9,46 56.7,44.8V43.7C56.7,42.2 55.5,41 54,41Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54"
+                android:endY="66"
+                android:startX="54"
+                android:startY="41"
+                android:type="linear">
+                <item android:color="#FFFFEDB0" android:offset="0" />
+                <item android:color="#FFF5B942" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#FFF5B942"
+        android:pathData="M50.4,67.8C50.4,69.8 52,71.4 54,71.4C56,71.4 57.6,69.8 57.6,67.8Z" />
+
+    <!-- Ondas -->
+    <path
+        android:pathData="M39.5,49.5C37.8,52.5 37.8,56.5 39.5,59.5M68.5,49.5C70.2,52.5 70.2,56.5 68.5,59.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+
+    <!-- La ✕ de la esquina -->
+    <path
+        android:fillColor="#FFF472B6"
+        android:pathData="M72,27C77,27 81,31 81,36C81,41 77,45 72,45C67,45 63,41 63,36C63,31 67,27 72,27Z"
+        android:strokeColor="#FF1B1242"
+        android:strokeWidth="2" />
+    <path
+        android:pathData="M68.8,32.8L75.2,39.2M75.2,32.8L68.8,39.2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+</vector>

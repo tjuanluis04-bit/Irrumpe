@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono de la barra de estado: Android solo usa la transparencia. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M7,2.5H17C19.5,2.5 21.5,4.5 21.5,7V17C21.5,19.5 19.5,21.5 17,21.5H7C4.5,21.5 2.5,19.5 2.5,17V7C2.5,4.5 4.5,2.5 7,2.5Z"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,6C10,6.2 8.6,7.9 8.6,10V13.2L7.2,15V15.6H16.8V15L15.4,13.2V10C15.4,7.9 14,6.2 12,6ZM10.4,16.6C10.4,17.5 11.1,18.2 12,18.2C12.9,18.2 13.6,17.5 13.6,16.6Z" />
+</vector>

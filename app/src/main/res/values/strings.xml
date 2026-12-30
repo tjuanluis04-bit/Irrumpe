@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Irrumpe</string>
+    <string name="tagline">Tus notificaciones, imposibles de ignorar</string>
+    <string name="listener_label">Irrumpe · marco de notificaciones</string>
+
+    <!-- Invasión -->
+    <string name="open">Abrir</string>
+    <string name="close_all">Cerrar todas (%d)</string>
+    <string name="more">+%d más</string>
+    <string name="close_notification">Quitar notificación</string>
+    <string name="hidden_title">Nueva notificación</string>
+    <string name="hidden_text">Desbloquea el teléfono para ver el contenido.</string>
+    <string name="preview_title">Hola, así irrumpo</string>
+    <string name="test_channel">Pruebas</string>
+    <string name="test_title">¡Irrumpí en tu pantalla!</string>
+    <string name="test_text">Así se verán tus notificaciones. Toca la ✕ de la esquina para quitar el marco, o desliza la tarjeta.</string>
+
+    <!-- Estado -->
+    <string name="status_on">Invasión activada</string>
+    <string name="status_on_detail">La próxima notificación tomará tu pantalla.</string>
+    <string name="status_off">En pausa</string>
+    <string name="status_off_detail">Nada va a irrumpir hasta que la enciendas.</string>
+    <string name="status_missing">Faltan permisos</string>
+    <string name="status_missing_detail">Activa los dos primeros permisos de abajo.</string>
+
+    <!-- Permisos -->
+    <string name="section_permissions">Permisos</string>
+    <string name="perm_listener">Leer notificaciones</string>
+    <string name="perm_listener_detail">Para saber cuándo llega una.</string>
+    <string name="perm_overlay">Mostrar sobre otras apps</string>
+    <string name="perm_overlay_detail">Para dibujar el marco en tu pantalla.</string>
+    <string name="perm_post">Notificación de prueba</string>
+    <string name="perm_post_detail">Opcional: solo la usa «Prueba real».</string>
+    <string name="grant">Activar</string>
+    <string name="granted">Concedido</string>
+    <string name="restricted_title">¿Sale «Ajuste restringido»?</string>
+    <string name="restricted_text">Android lo hace con los APK instalados fuera de una tienda. Intenta activar el permiso, cierra el aviso y abre la info de la app → ⋮ → «Permitir ajustes restringidos». Luego actívalo otra vez.</string>
+    <string name="open_app_info">Abrir info de la app</string>
+
+    <!-- Marcos y ajustes -->
+    <string name="section_frame">Elige tu marco</string>
+    <string name="section_behavior">Comportamiento</string>
+    <string name="opt_cancel">La ✕ también la borra</string>
+    <string name="opt_cancel_detail">Apagado: solo quita el marco.</string>
+    <string name="opt_lock">Invadir con pantalla bloqueada</string>
+    <string name="opt_lock_detail">Enciende la pantalla y muestra el marco.</string>
+    <string name="opt_hide">Ocultar contenido al bloquear</string>
+    <string name="opt_hide_detail">Se ve la app, no el mensaje.</string>
+    <string name="opt_important">Solo importantes</string>
+    <string name="opt_important_detail">Las silenciosas no interrumpen.</string>
+    <string name="opt_vibrate">Vibrar al invadir</string>
+    <string name="opt_vibrate_detail">Se suma a la vibración de la app original.</string>
+    <string name="auto_close">Cierre automático</string>
+    <string name="auto_close_detail">Quita el marco solo; la notificación se queda.</string>
+    <string name="auto_close_never">Nunca</string>
+    <string name="auto_close_seconds">%d s</string>
+
+    <!-- Apps -->
+    <string name="section_apps">Apps</string>
+    <string name="apps_row">Apps que pueden invadir</string>
+    <string name="apps_all">Todas</string>
+    <string name="apps_blocked">%d silenciadas</string>
+    <string name="apps_title">Apps que invaden</string>
+    <string name="search">Buscar app</string>
+    <string name="allow_all">Permitir todas</string>
+    <string name="block_all">Silenciar todas</string>
+    <string name="loading">Cargando apps…</string>
+    <string name="no_apps">No hay apps con ese nombre.</string>
+    <string name="back">Volver</string>
+
+    <!-- Pruebas -->
+    <string name="preview">Ver marco</string>
+    <string name="real_test">Prueba real (5 s)</string>
+    <string name="need_overlay">Primero activa «Mostrar sobre otras apps».</string>
+    <string name="need_permissions">Activa los dos primeros permisos.</string>
+    <string name="need_enabled">Enciende la invasión primero.</string>
+    <string name="test_scheduled">Llega en 5 s. Sal de la app o bloquea el teléfono.</string>
+</resources>

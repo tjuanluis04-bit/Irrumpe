@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Capa para los iconos temáticos de Android 13+. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M61,30H42C35.4,30 30,35.4 30,42V66C30,72.6 35.4,78 42,78H66C72.6,78 78,72.6 78,66V47"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="4" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,41C52.5,41 51.3,42.2 51.3,43.7V44.8C47.1,46 44.4,49.8 44.4,54.3V61.3L41.6,64.5V65.8H66.4V64.5L63.6,61.3V54.3C63.6,49.8 60.9,46 56.7,44.8V43.7C56.7,42.2 55.5,41 54,41ZM50.4,67.8C50.4,69.8 52,71.4 54,71.4C56,71.4 57.6,69.8 57.6,67.8Z" />
+    <path
+        android:pathData="M69,31L77,39M77,31L69,39"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.4" />
+</vector>
